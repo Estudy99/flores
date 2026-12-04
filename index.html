@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Flores</title>
+    <link rel="stylesheet" href="CSS/flor.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  </head>
+<body>
+    <div class="contenedor">
+        <h1>Catálogo de flores</h1>
+
+        <input type="text" id="buscador" placeholder="Buscar por nombre...">
+
+        <form id="formflor">
+            <input type="hidden" id="idflor">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label for="descripcion">Descripción:</label>
+            <textarea rows="4" id="descripcion"></textarea>
+
+            <label for="costo">Costo ($):</label>
+            <input type="number" step="0.01" id="costo" required>
+
+            <label for="imagen">Enlace de imagen:</label>
+            <input type="url" id="imagen" placeholder="https://imagen.com">
+
+            <br><br>
+            <button type="submit" id="miBoton">Guardar</button>
+            <button type="button" id="btnCancelar" style="display:none; background-color:#7f8c8d;">Cancelar</button>
+        </form>
+
+        <p id="mensaje"></p>
+        <hr>
+        <div id="listaflor"></div>
+    </div>
+    <script src="JS/flor.js" defer></script>
+</body>
+</html>
